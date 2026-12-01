@@ -9,7 +9,7 @@
 
   <ItemGroup>
     <PackageReference Include="Gecko.NCore.Client" Version="12.0.1" />
-    <PackageReference Include="Gecko.NCore.Client.Documents.V2" Version="9.0.1" />
+    <PackageReference Include="Gecko.NCore.Client.Documents.V2" Version="9.1.0" />
     <PackageReference Include="Gecko.NCore.Client.Functions.V2" Version="8.0.1" />
     <PackageReference Include="Gecko.NCore.Client.ObjectModel.V3.En" Version="10.0.1" />
     <PackageReference Include="Gecko.NCore.Client.ObjectModel.V3.No" Version="10.0.1" />
