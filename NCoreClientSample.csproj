@@ -12,7 +12,7 @@
     <PackageReference Include="Gecko.NCore.Client.Documents.V2" Version="9.1.0" />
     <PackageReference Include="Gecko.NCore.Client.Functions.V2" Version="8.0.1" />
     <PackageReference Include="Gecko.NCore.Client.ObjectModel.V3.En" Version="10.1.0" />
-    <PackageReference Include="Gecko.NCore.Client.ObjectModel.V3.No" Version="10.0.1" />
+    <PackageReference Include="Gecko.NCore.Client.ObjectModel.V3.No" Version="10.1.0" />
     <PackageReference Include="Microsoft.Extensions.Configuration" Version="11.0.0" />
     <PackageReference Include="Microsoft.Extensions.Configuration.Binder" Version="11.0.0" />
     <PackageReference Include="Microsoft.Extensions.Configuration.Json" Version="11.0.0" />
